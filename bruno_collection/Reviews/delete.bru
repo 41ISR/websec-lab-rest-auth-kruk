@@ -1,0 +1,24 @@
+meta {
+  name: delete
+  type: http
+  seq: 3
+}
+
+delete {
+  url: http://localhost:3000/api/reviews/:id
+  body: none
+  auth: inherit
+}
+
+params:path {
+  id: 1
+}
+
+headers {
+  Authorization: bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJhZG1pbiIsImVtYWlsIjoiZndlZndlZndlZndlQG1haWwucnUiLCJwYXNzd29yZCI6IiQyYiQxMCQ2OHpmQ0xaWThDTlJsSjhqUVI4dDh1S0RuOURxc1c2cXFaV0d0WWJIUUd1ejJsVTZpaFZmSyIsInJvbGUiOiJ1c2VyIiwiY3JlYXRlZEF0IjoiMjAyNi0wMi0xOCAyMDowODozMiIsImlhdCI6MTc3MTQ0NTM2MSwiZXhwIjoxNzcxNTMxNzYxfQ.F8NDLoFpxki6ZHisFIALCYcdOwex0wJusalFLvPqQ38
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
